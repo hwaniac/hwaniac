@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "NIFS integrated observation network",
-    "generatedAtUTC": "2026-11-29T20:10:44.069105+00:00",
+    "generatedAtUTC": "2026-11-30T02:07:15.891900+00:00",
     "layer": "surface",
     "stationCount": 210,
     "stationsWithCoordinates": 210,
@@ -931,7 +931,7 @@
       "surfaceTempAvailable": true,
       "middleTempAvailable": false,
       "bottomTempAvailable": false,
-      "underInspection": "N",
+      "underInspection": "Y",
       "dataType": "T"
     },
     {
@@ -2647,7 +2647,7 @@
       "surfaceTempAvailable": true,
       "middleTempAvailable": false,
       "bottomTempAvailable": false,
-      "underInspection": "N",
+      "underInspection": "Y",
       "dataType": "T"
     },
     {
