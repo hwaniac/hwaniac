@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "NIFS integrated observation network",
-    "generatedAtUTC": "2026-11-30T12:06:04.300387+00:00",
+    "generatedAtUTC": "2026-12-01T02:57:03.870740+00:00",
     "layer": "surface",
     "stationCount": 210,
     "stationsWithCoordinates": 210,
@@ -2219,7 +2219,7 @@
       "middleTempAvailable": true,
       "bottomTempAvailable": true,
       "underInspection": "N",
-      "dataType": "T"
+      "dataType": "F"
     },
     {
       "stationCode": "btdi5",
@@ -2583,7 +2583,7 @@
       "middleTempAvailable": false,
       "bottomTempAvailable": false,
       "underInspection": "Y",
-      "dataType": "F"
+      "dataType": "T"
     },
     {
       "stationCode": "fhml6",
