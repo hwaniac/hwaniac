@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "NIFS integrated observation network",
-    "generatedAtUTC": "2026-12-11T16:58:45.610144+00:00",
+    "generatedAtUTC": "2026-12-12T08:38:46.241067+00:00",
     "layer": "surface",
     "stationCount": 210,
     "stationsWithCoordinates": 210,
@@ -189,7 +189,7 @@
       "lon": 128.5239,
       "surfaceTempAvailable": true,
       "middleTempAvailable": true,
-      "bottomTempAvailable": false,
+      "bottomTempAvailable": true,
       "underInspection": "N",
       "dataType": "T"
     },
@@ -2242,8 +2242,8 @@
       "lat": 34.8232,
       "lon": 128.3565,
       "surfaceTempAvailable": true,
-      "middleTempAvailable": false,
-      "bottomTempAvailable": false,
+      "middleTempAvailable": true,
+      "bottomTempAvailable": true,
       "underInspection": "N",
       "dataType": "T"
     },
@@ -2282,7 +2282,7 @@
       "lon": 128.388,
       "surfaceTempAvailable": true,
       "middleTempAvailable": true,
-      "bottomTempAvailable": true,
+      "bottomTempAvailable": false,
       "underInspection": "N",
       "dataType": "T"
     },
@@ -2583,7 +2583,7 @@
       "middleTempAvailable": false,
       "bottomTempAvailable": false,
       "underInspection": "Y",
-      "dataType": "T"
+      "dataType": "F"
     },
     {
       "stationCode": "fhml6",
