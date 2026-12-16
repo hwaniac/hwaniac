@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "NIFS integrated observation network",
-    "generatedAtUTC": "2026-12-16T07:54:59.455956+00:00",
+    "generatedAtUTC": "2026-12-16T18:45:07.606168+00:00",
     "layer": "surface",
     "stationCount": 210,
     "stationsWithCoordinates": 210,
@@ -2583,7 +2583,7 @@
       "middleTempAvailable": false,
       "bottomTempAvailable": false,
       "underInspection": "Y",
-      "dataType": "T"
+      "dataType": "F"
     },
     {
       "stationCode": "fhml6",
