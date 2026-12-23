@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "NIFS integrated observation network",
-    "generatedAtUTC": "2026-12-23T02:46:26.431683+00:00",
+    "generatedAtUTC": "2026-12-23T09:42:18.933410+00:00",
     "layer": "surface",
     "stationCount": 210,
     "stationsWithCoordinates": 210,
@@ -19,7 +19,7 @@
       "lat": 37.799,
       "lon": 128.9492,
       "surfaceTempAvailable": true,
-      "middleTempAvailable": true,
+      "middleTempAvailable": false,
       "bottomTempAvailable": false,
       "underInspection": "N",
       "dataType": "T"
@@ -189,7 +189,7 @@
       "lon": 128.5239,
       "surfaceTempAvailable": true,
       "middleTempAvailable": true,
-      "bottomTempAvailable": false,
+      "bottomTempAvailable": true,
       "underInspection": "N",
       "dataType": "T"
     },
@@ -1036,7 +1036,7 @@
       "middleTempAvailable": false,
       "bottomTempAvailable": false,
       "underInspection": "N",
-      "dataType": "T"
+      "dataType": "F"
     },
     {
       "stationCode": "fshj7",
@@ -1074,7 +1074,7 @@
       "surfaceTempAvailable": true,
       "middleTempAvailable": false,
       "bottomTempAvailable": false,
-      "underInspection": "Y",
+      "underInspection": "N",
       "dataType": "T"
     },
     {
@@ -1438,7 +1438,7 @@
       "surfaceTempAvailable": true,
       "middleTempAvailable": false,
       "bottomTempAvailable": false,
-      "underInspection": "Y",
+      "underInspection": "N",
       "dataType": "T"
     },
     {
@@ -1789,7 +1789,7 @@
       "surfaceTempAvailable": true,
       "middleTempAvailable": false,
       "bottomTempAvailable": false,
-      "underInspection": "Y",
+      "underInspection": "N",
       "dataType": "T"
     },
     {
@@ -1932,7 +1932,7 @@
       "surfaceTempAvailable": true,
       "middleTempAvailable": false,
       "bottomTempAvailable": false,
-      "underInspection": "Y",
+      "underInspection": "N",
       "dataType": "T"
     },
     {
